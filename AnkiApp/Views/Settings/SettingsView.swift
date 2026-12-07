@@ -13,6 +13,7 @@ struct LoginView: View {
                 VStack(spacing: 10) {
                     Image(systemName: "icloud.and.arrow.up.fill")
                         .font(.system(size: 44))
+                        .accessibilityHidden(true)
                         .foregroundStyle(.tint)
                     Text("Sync with AnkiWeb")
                         .font(.title2.bold())

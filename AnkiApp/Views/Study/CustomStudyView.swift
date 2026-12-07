@@ -149,6 +149,8 @@ struct CustomStudyView: View {
                                     }
                                 }
                             }
+                            .accessibilityElement(children: .combine)
+                            .accessibilityAddTraits(selectedTags.contains(tag) ? .isSelected : [])
                         }
                     } header: {
                         Text("Require one of these tags")

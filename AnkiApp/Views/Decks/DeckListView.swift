@@ -171,6 +171,7 @@ struct SyncButton: View {
         }
         .disabled(app.isSyncing)
         .accessibilityLabel("Sync")
+        .accessibilityValue(app.isSyncing ? "Syncing" : (app.hasUnsyncedChanges ? "Unsynced changes" : ""))
         .sheet(isPresented: $showLogin) {
             NavigationStack { LoginView() }
         }
@@ -207,6 +208,8 @@ struct TodaySummary: View {
         .frame(maxWidth: .infinity)
         .padding(.vertical, 12)
         .glassEffect(.regular.tint(color.opacity(0.08)), in: .rect(cornerRadius: 20))
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("\(value) \(title)")
     }
 }
 
@@ -236,6 +239,8 @@ struct DeckRow: View {
                             .frame(width: 20, height: 28)
                     }
                     .buttonStyle(.plain)
+                    .accessibilityLabel(isExpanded ? "Collapse \(node.deck.baseName)" : "Expand \(node.deck.baseName)")
+                    .accessibilityValue(isExpanded ? "Expanded" : "Collapsed")
                 } else {
                     Color.clear.frame(width: 20, height: 28)
                 }
@@ -249,6 +254,22 @@ struct DeckRow: View {
             .padding(.leading, CGFloat(depth) * 16)
             .contentShape(.rect)
             .onTapGesture { onStudy(node.deck.id) }
+            .accessibilityElement(children: .combine)
+            .accessibilityLabel(node.deck.baseName)
+            .accessibilityValue(countsDescription(node.counts))
+            .accessibilityAddTraits(.isButton)
+            .accessibilityHint("Starts studying this deck")
+            .accessibilityAction { onStudy(node.deck.id) }
+            .accessibilityActions {
+                if !node.children.isEmpty {
+                    Button(isExpanded ? "Collapse" : "Expand") { withAnimation(.snappy) { toggle() } }
+                }
+                Button("Overview & Options") { onOpen(node.deck.id) }
+                Button("Rename") { onRename(node.deck) }
+                if node.deck.id != 1 {
+                    Button("Delete") { onDelete(node.deck) }
+                }
+            }
             .contextMenu {
                 Button("Study", systemImage: "play.fill") { onStudy(node.deck.id) }
                 Button("Overview & Options", systemImage: "info.circle") { onOpen(node.deck.id) }
@@ -281,6 +302,11 @@ struct DeckRow: View {
     }
 }
 
+/// Spoken form of a deck's due counts, which are otherwise shown only as coloured numbers.
+func countsDescription(_ c: DeckCounts) -> String {
+    "\(c.new) new, \(c.learn) learning, \(c.review) to review"
+}
+
 struct CountsView: View {
     let counts: DeckCounts
     @AppStorage(ThemeKey.colorfulDeckCounts) private var colorful = true
@@ -292,6 +318,8 @@ struct CountsView: View {
             number(counts.review, .green)
         }
         .font(.subheadline.monospacedDigit().weight(.semibold))
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel(countsDescription(counts))
     }
 
     private func number(_ n: Int, _ color: Color) -> some View {
