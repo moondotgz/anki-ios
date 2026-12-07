@@ -82,6 +82,7 @@ struct ImportView: View {
                 VStack(spacing: 14) {
                     Image(systemName: p.isCollectionPackage ? "archivebox.fill" : "shippingbox.fill")
                         .font(.system(size: 40))
+                        .accessibilityHidden(true)
                         .foregroundStyle(.tint)
                     VStack(spacing: 4) {
                         Text(p.fileName)
@@ -214,6 +215,7 @@ struct ImportView: View {
         VStack(spacing: 18) {
             Image(systemName: "checkmark.circle.fill")
                 .font(.system(size: 56))
+                .accessibilityHidden(true)
                 .foregroundStyle(.green)
                 .symbolEffect(.bounce, value: true)
             Text(request.isCollectionPackage ? "Collection Restored" : "Import Complete")

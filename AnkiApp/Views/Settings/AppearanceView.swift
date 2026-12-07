@@ -45,6 +45,7 @@ struct AppearanceView: View {
                             }
                             .buttonStyle(.plain)
                             .accessibilityLabel(choice.title)
+                            .accessibilityAddTraits(accent == choice ? .isSelected : [])
                         }
                     }
                 }
@@ -75,6 +76,9 @@ struct AppearanceView: View {
                                 .padding(.vertical, 6)
                             }
                             .buttonStyle(.plain)
+                            .accessibilityElement(children: .ignore)
+                            .accessibilityLabel("\(icon.title) App Icon")
+                            .accessibilityAddTraits(currentIcon == icon.name ? [.isButton, .isSelected] : .isButton)
                         }
                     }
                     .padding(.horizontal, 4)
@@ -98,10 +102,11 @@ struct AppearanceView: View {
                     Slider(value: $fontScale, in: 0.7...2.0, step: 0.05) {
                         Text("Card text size")
                     } minimumValueLabel: {
-                        Image(systemName: "textformat.size.smaller")
+                        Image(systemName: "textformat.size.smaller").accessibilityHidden(true)
                     } maximumValueLabel: {
-                        Image(systemName: "textformat.size.larger")
+                        Image(systemName: "textformat.size.larger").accessibilityHidden(true)
                     }
+                    .accessibilityValue("\(Int((fontScale * 100).rounded())) percent")
                 }
                 Toggle("Tap card to show answer", isOn: $tapToReveal)
             } header: {
@@ -119,6 +124,8 @@ struct AppearanceView: View {
                 }
                 Toggle("Haptic feedback", isOn: $haptics)
                 AnswerButtonsPreview(style: buttonStyle, size: buttonSize)
+                    .accessibilityElement(children: .combine)
+                    .accessibilityLabel("Answer buttons preview")
                     .listRowBackground(Color.clear)
                     .listRowInsets(EdgeInsets(top: 8, leading: 0, bottom: 8, trailing: 0))
             } header: {

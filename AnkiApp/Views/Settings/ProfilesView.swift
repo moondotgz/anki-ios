@@ -29,6 +29,8 @@ struct ProfilesSection: View {
                         }
                     }
                 }
+                .accessibilityElement(children: .combine)
+                .accessibilityAddTraits(profile.id == app.profile.id ? .isSelected : [])
                 .swipeActions(edge: .trailing) {
                     if profile.id != app.profile.id {
                         Button("Delete", systemImage: "trash", role: .destructive) { deleting = profile }
@@ -106,6 +108,7 @@ struct ProfileBadge: View {
             .foregroundStyle(.white)
             .frame(width: size, height: size)
             .background(color.gradient, in: .circle)
+            .accessibilityHidden(true)
     }
 }
 

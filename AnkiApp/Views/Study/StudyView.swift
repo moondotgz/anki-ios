@@ -270,6 +270,8 @@ struct StudyView: View {
                     .padding(.horizontal, 16)
                     .frame(height: 44)
                     .glassEffect(.regular, in: .capsule)
+                    .accessibilityElement(children: .ignore)
+                    .accessibilityLabel("Remaining: \(model.counts.new) new, \(model.counts.learn) learning, \(model.counts.review) to review")
                 }
 
                 Spacer()
@@ -342,6 +344,7 @@ struct StudyView: View {
         .buttonStyle(.plain)
         .glassEffect(.regular.interactive(), in: .circle)
         .accessibilityLabel("More")
+        .accessibilityValue(model.card.map { $0.flag != 0 ? "Card flagged" : "" } ?? "")
     }
 
     // MARK: Answer bar
@@ -387,6 +390,8 @@ struct StudyView: View {
                               style: buttonStyle, size: buttonSize, showInterval: model.showIntervals)
         }
         .buttonStyle(.plain)
+        .accessibilityLabel(title)
+        .accessibilityValue(model.showIntervals ? "Next review in \(model.intervals[rating - 1])" : "")
         .keyboardShortcut(key, modifiers: [])
     }
 
@@ -422,6 +427,7 @@ struct CongratsView: View {
         VStack(spacing: 18) {
             Image(systemName: "checkmark.seal.fill")
                 .font(.system(size: 64))
+                .accessibilityHidden(true)
                 .foregroundStyle(.green.gradient)
                 .symbolEffect(.bounce, value: true)
             Text("Congratulations!")

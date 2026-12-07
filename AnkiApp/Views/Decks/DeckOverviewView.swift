@@ -5,6 +5,8 @@ struct DeckOverviewView: View {
     let deckID: Int64
     let onStudy: () -> Void
     @State private var exportURL: URL?
+    /// Scales with Dynamic Type; 34pt at the default size, as before.
+    @ScaledMetric(relativeTo: .largeTitle) private var tileNumberSize: CGFloat = 34
     @State private var showOptions = false
     @State private var showCustomStudy = false
     @State private var editFiltered = false
@@ -143,7 +145,7 @@ struct DeckOverviewView: View {
     private func tile(_ title: String, _ value: Int, _ color: Color) -> some View {
         VStack(spacing: 4) {
             Text("\(value)")
-                .font(.system(size: 34, weight: .bold, design: .rounded).monospacedDigit())
+                .font(.system(size: tileNumberSize, weight: .bold, design: .rounded).monospacedDigit())
                 .foregroundStyle(color)
             Text(title)
                 .font(.caption.weight(.medium))
@@ -152,6 +154,8 @@ struct DeckOverviewView: View {
         .frame(maxWidth: .infinity)
         .padding(.vertical, 18)
         .glassEffect(.regular.tint(color.opacity(0.1)), in: .rect(cornerRadius: 24))
+        .accessibilityElement(children: .ignore)
+        .accessibilityLabel("\(value) \(title)")
     }
 }
 

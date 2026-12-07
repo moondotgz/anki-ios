@@ -83,21 +83,25 @@ struct StatsView: View {
                         .cornerRadius(4)
                 }
                 .frame(width: 120, height: 120)
+                .accessibilityHidden(true) // the legend beside it lists the same numbers
                 .overlay {
                     VStack(spacing: 0) {
                         Text("\(total)").font(.title3.bold().monospacedDigit())
                         Text("cards").font(.caption2).foregroundStyle(.secondary)
                     }
+                    .accessibilityElement(children: .combine)
+                    .accessibilityLabel("\(total) cards total")
                 }
                 VStack(alignment: .leading, spacing: 6) {
                     ForEach(items, id: \.0) { item in
                         HStack {
-                            Circle().fill(item.2).frame(width: 8, height: 8)
+                            Circle().fill(item.2).frame(width: 8, height: 8).accessibilityHidden(true)
                             Text(item.0)
                             Spacer()
                             Text("\(item.1)").monospacedDigit().foregroundStyle(.secondary)
                         }
                         .font(.subheadline)
+                        .accessibilityElement(children: .combine)
                     }
                     if stats.suspendedCards > 0 {
                         Text("\(stats.suspendedCards) suspended")

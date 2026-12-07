@@ -125,6 +125,7 @@ struct BrowseView: View {
                         } label: {
                             Image(systemName: "ellipsis")
                         }
+                        .accessibilityLabel("Actions for Selected Cards")
                     }
                     Button(editMode == .active ? "Done" : "Select") {
                         withAnimation {
@@ -228,5 +229,15 @@ struct BrowserRowView: View {
         }
         .padding(.vertical, 2)
         .background(row.queue == CardQueue.suspended ? Color.yellow.opacity(0.08) : .clear)
+        .accessibilityElement(children: .combine)
+        .accessibilityValue(accessibilityStatus)
+    }
+
+    /// Flag and suspended state are only shown by colour, so spell them out.
+    private var accessibilityStatus: String {
+        var parts: [String] = []
+        if row.flag != 0 { parts.append("Flagged") }
+        if row.queue == CardQueue.suspended { parts.append("Suspended") }
+        return parts.joined(separator: ", ")
     }
 }

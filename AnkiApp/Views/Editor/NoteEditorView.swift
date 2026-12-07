@@ -57,6 +57,7 @@ struct NoteEditorView: View {
                             Spacer()
                             if nt.isCloze, idx == 0 {
                                 Button("Cloze") { insertCloze(idx) }
+                                    .accessibilityLabel("Insert Cloze Deletion")
                                     .font(.caption.weight(.semibold))
                                     .buttonStyle(.glass)
                                     .controlSize(.small)
@@ -67,6 +68,7 @@ struct NoteEditorView: View {
                             ), matching: .images) {
                                 Image(systemName: "photo.badge.plus")
                             }
+                            .accessibilityLabel("Insert Image into \(name)")
                             .buttonStyle(.glass)
                             .controlSize(.small)
                         }
