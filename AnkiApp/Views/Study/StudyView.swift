@@ -144,7 +144,14 @@ final class StudyModel {
 
     /// Re-renders after the note was edited.
     func reloadCurrent() {
-        guard let card, let col = app.col, let n = try? col.note(card.nid) else { return }
+        guard let card, let col = app.col else { return }
+        // the editor can suspend the card being studied
+        if let fresh = try? col.card(card.id), fresh.queue == CardQueue.suspended {
+            session?.skipCurrent()
+            next()
+            return
+        }
+        guard let n = try? col.note(card.nid) else { return }
         note = n
         rendered = CardRenderer.render(card: card, note: n, collection: col)
     }
@@ -212,7 +219,7 @@ struct StudyView: View {
         .statusBarHidden(false)
         .tint(accent.color)
         .preferredColorScheme(appearance.colorScheme)
-        .sheet(item: $editingNote) { note in
+        .sheet(item: $editingNote, onDismiss: { model.reloadCurrent() }) { note in
             NavigationStack {
                 NoteEditorView(mode: .edit(note)) { model.reloadCurrent() }
             }

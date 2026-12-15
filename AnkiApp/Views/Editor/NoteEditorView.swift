@@ -82,6 +82,28 @@ struct NoteEditorView: View {
                     .autocorrectionDisabled()
             }
 
+            if let original, let nt = notetype {
+                let cards = noteCards(original.id)
+                if !cards.isEmpty {
+                    Section {
+                        ForEach(cards) { card in
+                            Toggle(isOn: Binding(
+                                get: { card.queue == CardQueue.suspended },
+                                set: { on in app.perform { try $0.suspend(cardIDs: [card.id], on) } }
+                            )) {
+                                Label(cardName(card, nt), systemImage: card.queue == CardQueue.suspended
+                                      ? "pause.circle.fill" : "rectangle.on.rectangle")
+                            }
+                            .accessibilityHint("Suspended cards are not shown for review")
+                        }
+                    } header: {
+                        Text("Suspended Cards")
+                    } footer: {
+                        Text("Changes here are saved immediately.")
+                    }
+                }
+            }
+
             if let addedMessage {
                 Section {
                     Label(addedMessage, systemImage: "checkmark.circle.fill")
@@ -110,6 +132,17 @@ struct NoteEditorView: View {
             guard let item else { return }
             Task { await insertImage(item) }
         }
+    }
+
+    private func noteCards(_ nid: Int64) -> [Card] {
+        _ = app.revision
+        return (try? app.col?.cards(ofNote: nid)) ?? []
+    }
+
+    private func cardName(_ card: Card, _ nt: Notetype) -> String {
+        if nt.isCloze { return "Cloze \(card.ord + 1)" }
+        let names = nt.templateNames
+        return card.ord < names.count && !names[card.ord].isEmpty ? names[card.ord] : "Card \(card.ord + 1)"
     }
 
     private func binding(_ idx: Int) -> Binding<String> {
