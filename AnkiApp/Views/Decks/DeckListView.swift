@@ -225,6 +225,18 @@ struct DeckRow: View {
 
     private var isExpanded: Bool { expanded ?? !node.deck.collapsed }
 
+    /// Card and suspended totals for this deck and its subdecks.
+    private var suspension: SuspensionCounts { Self.suspension(of: node, in: app.deckSuspension) }
+
+    private static func suspension(of node: DeckTreeNode, in map: [Int64: SuspensionCounts]) -> SuspensionCounts {
+        node.children.reduce(map[node.id] ?? SuspensionCounts()) { $0 + suspension(of: $1, in: map) }
+    }
+
+    private func setSuspended(_ suspend: Bool) {
+        let id = node.deck.id
+        app.perform { try $0.suspendDeck(id, suspend) }
+    }
+
     var body: some View {
         Group {
             HStack(spacing: 10) {
@@ -246,8 +258,15 @@ struct DeckRow: View {
                 }
                 Text(node.deck.baseName)
                     .font(depth == 0 ? .body.weight(.medium) : .body)
-                    .foregroundStyle(node.deck.isFiltered ? Color.accentColor : Color.primary)
+                    .foregroundStyle(node.deck.isFiltered ? Color.accentColor
+                                     : (suspension.allSuspended ? Color.secondary : Color.primary))
                     .lineLimit(2)
+                if suspension.allSuspended {
+                    Image(systemName: "pause.circle.fill")
+                        .font(.subheadline)
+                        .foregroundStyle(.yellow)
+                        .accessibilityHidden(true)
+                }
                 Spacer(minLength: 8)
                 CountsView(counts: node.counts)
             }
@@ -256,7 +275,8 @@ struct DeckRow: View {
             .onTapGesture { onStudy(node.deck.id) }
             .accessibilityElement(children: .combine)
             .accessibilityLabel(node.deck.baseName)
-            .accessibilityValue(countsDescription(node.counts))
+            .accessibilityValue(suspension.allSuspended ? "Suspended, " + countsDescription(node.counts)
+                                : countsDescription(node.counts))
             .accessibilityAddTraits(.isButton)
             .accessibilityHint("Starts studying this deck")
             .accessibilityAction { onStudy(node.deck.id) }
@@ -266,6 +286,11 @@ struct DeckRow: View {
                 }
                 Button("Overview & Options") { onOpen(node.deck.id) }
                 Button("Rename") { onRename(node.deck) }
+                if !node.deck.isFiltered {
+                    let s = suspension
+                    if s.suspended < s.total { Button("Suspend All Cards") { setSuspended(true) } }
+                    if s.suspended > 0 { Button("Unsuspend All Cards") { setSuspended(false) } }
+                }
                 if node.deck.id != 1 {
                     Button("Delete") { onDelete(node.deck) }
                 }
@@ -274,6 +299,15 @@ struct DeckRow: View {
                 Button("Study", systemImage: "play.fill") { onStudy(node.deck.id) }
                 Button("Overview & Options", systemImage: "info.circle") { onOpen(node.deck.id) }
                 Button("Rename", systemImage: "pencil") { onRename(node.deck) }
+                if !node.deck.isFiltered {
+                    let s = suspension
+                    if s.suspended < s.total {
+                        Button("Suspend All Cards", systemImage: "pause.circle") { setSuspended(true) }
+                    }
+                    if s.suspended > 0 {
+                        Button("Unsuspend All Cards", systemImage: "play.circle") { setSuspended(false) }
+                    }
+                }
                 if node.deck.id != 1 {
                     Button("Delete", systemImage: "trash", role: .destructive) { onDelete(node.deck) }
                 }

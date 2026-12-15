@@ -17,6 +17,11 @@ struct DeckOverviewView: View {
         return app.col?.deck(deckID)
     }
 
+    private var suspension: SuspensionCounts {
+        _ = app.revision
+        return app.suspension(ofDeckTree: deckID)
+    }
+
     private var counts: DeckCounts {
         _ = app.revision
         guard let col = app.col else { return DeckCounts() }
@@ -57,6 +62,18 @@ struct DeckOverviewView: View {
                     .controlSize(.large)
                     .disabled(counts.total == 0)
 
+                    if !deck.isFiltered && suspension.suspended > 0 {
+                        Label(suspension.allSuspended
+                              ? "All \(suspension.total) cards in this deck are suspended."
+                              : "\(suspension.suspended) of \(suspension.total) cards are suspended.",
+                              systemImage: "pause.circle.fill")
+                            .font(.callout)
+                            .foregroundStyle(.secondary)
+                            .frame(maxWidth: .infinity, alignment: .leading)
+                            .padding()
+                            .glassEffect(.regular.tint(Color.yellow.opacity(0.1)), in: .rect(cornerRadius: 20))
+                    }
+
                     if !deck.description.isEmpty {
                         Text(HTML.toPlainText(deck.description))
                             .font(.callout)
@@ -83,6 +100,25 @@ struct DeckOverviewView: View {
                                         .frame(maxWidth: .infinity)
                                 }
                                 .buttonStyle(.glass)
+                                if suspension.suspended < suspension.total {
+                                    Button {
+                                        app.perform { try $0.suspendDeck(deckID, true) }
+                                    } label: {
+                                        Label("Suspend All Cards", systemImage: "pause.circle")
+                                            .frame(maxWidth: .infinity)
+                                    }
+                                    .buttonStyle(.glass)
+                                    .accessibilityHint("Suspends every card in this deck and its subdecks")
+                                }
+                                if suspension.suspended > 0 {
+                                    Button {
+                                        app.perform { try $0.suspendDeck(deckID, false) }
+                                    } label: {
+                                        Label("Unsuspend All Cards", systemImage: "play.circle")
+                                            .frame(maxWidth: .infinity)
+                                    }
+                                    .buttonStyle(.glass)
+                                }
                             } else {
                                 Button {
                                     app.perform { _ = try $0.rebuildFilteredDeck(deckID) }

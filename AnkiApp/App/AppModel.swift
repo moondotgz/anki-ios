@@ -28,6 +28,8 @@ final class AppModel {
     private(set) var col: Collection?
     private(set) var media: MediaManager?
     private(set) var deckTree: [DeckTreeNode] = []
+    /// Card and suspended totals per deck (subdecks not included).
+    private(set) var deckSuspension: [Int64: SuspensionCounts] = [:]
     /// Bumped after any change so views can reload.
     private(set) var revision = 0
 
@@ -102,6 +104,7 @@ final class AppModel {
         col = nil
         media = nil
         deckTree = []
+        deckSuspension = [:]
         profile = next
         ProfileStore.currentID = next.id
         hostKey = Keychain.get(next.key("hostKey"))
@@ -173,6 +176,7 @@ final class AppModel {
     func refresh() {
         guard let col, !isImporting else { return }
         deckTree = Scheduler(collection: col).deckTree()
+        deckSuspension = (try? col.suspensionCountsByDeck()) ?? [:]
         revision += 1
     }
 
@@ -185,6 +189,12 @@ final class AppModel {
             errorMessage = error.localizedDescription
         }
         refresh()
+    }
+
+    /// Card and suspended totals for a deck and all its subdecks.
+    func suspension(ofDeckTree id: Int64) -> SuspensionCounts {
+        guard let col else { return SuspensionCounts() }
+        return col.deckTreeIDs(id).reduce(SuspensionCounts()) { $0 + (deckSuspension[$1] ?? SuspensionCounts()) }
     }
 
     var hasUnsyncedChanges: Bool {

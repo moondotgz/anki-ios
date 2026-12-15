@@ -591,15 +591,39 @@ final class Collection {
     func suspend(cardIDs: [Int64], _ suspend: Bool) throws {
         try db.transaction {
             for cid in cardIDs {
-                guard var c = try card(cid) else { continue }
-                if suspend {
-                    c.queue = CardQueue.suspended
-                } else if c.queue == CardQueue.suspended {
-                    c.queue = Collection.restoredQueue(for: c)
-                }
+                guard var c = try card(cid), (c.queue == CardQueue.suspended) != suspend else { continue }
+                c.queue = suspend ? CardQueue.suspended : Collection.restoredQueue(for: c)
                 try updateCard(c)
             }
         }
+    }
+
+    /// IDs of every card in a deck and its subdecks, including cards
+    /// temporarily moved out into a filtered deck.
+    func cardIDs(inDeckTree id: Int64) throws -> [Int64] {
+        let ids = deckTreeIDs(id)
+        let marks = Array(repeating: "?", count: ids.count).joined(separator: ",")
+        return try db.query("select id from cards where did in (\(marks)) or odid in (\(marks))",
+                            params: ids + ids).map { $0[0].int }
+    }
+
+    /// Card and suspended-card totals for each deck, counting cards in a
+    /// filtered deck towards their home deck. Subdecks are not included.
+    func suspensionCountsByDeck() throws -> [Int64: SuspensionCounts] {
+        var out: [Int64: SuspensionCounts] = [:]
+        for r in try db.query("""
+            select case when odid != 0 then odid else did end as home, count(),
+                   coalesce(sum(queue = \(CardQueue.suspended)), 0)
+            from cards group by home
+            """) {
+            out[r[0].int] = SuspensionCounts(total: Int(r[1].int), suspended: Int(r[2].int))
+        }
+        return out
+    }
+
+    /// Suspends or unsuspends every card in a deck and its subdecks.
+    func suspendDeck(_ id: Int64, _ suspend: Bool) throws {
+        try self.suspend(cardIDs: try cardIDs(inDeckTree: id), suspend)
     }
 
     func bury(cardIDs: [Int64]) throws {
@@ -687,4 +711,13 @@ final class Collection {
     var cardCount: Int { (try? Int(db.int("select count() from cards"))) ?? 0 }
     var noteCount: Int { (try? Int(db.int("select count() from notes"))) ?? 0 }
     var isEmpty: Bool { ((try? db.int("select exists(select 1 from cards)")) ?? 0) == 0 }
+}
+
+struct SuspensionCounts {
+    var total = 0
+    var suspended = 0
+
+    static func + (a: Self, b: Self) -> Self { Self(total: a.total + b.total, suspended: a.suspended + b.suspended) }
+
+    var allSuspended: Bool { total > 0 && suspended == total }
 }
