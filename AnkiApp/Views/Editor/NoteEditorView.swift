@@ -228,7 +228,9 @@ struct NoteEditorView: View {
                 try col.save()
                 onSave()
                 app.refresh()
-                addedMessage = "Added \(count) card\(count == 1 ? "" : "s")"
+                addedMessage = count == 1
+                    ? String(localized: "Added 1 card")
+                    : String(localized: "Added \(count) cards")
                 // keep sticky fields, clear the rest
                 fields = nt.fields.enumerated().map { idx, f in
                     f["sticky"].bool(or: false) && idx < fields.count ? fields[idx] : ""

@@ -286,19 +286,19 @@ struct ImportView: View {
         if let result {
             phase = .done(result)
         } else {
-            phase = .failed(app.errorMessage ?? "The import failed.")
+            phase = .failed(app.errorMessage ?? String(localized: "The import failed."))
             app.errorMessage = nil
         }
     }
 
     private func restore(_ opened: OpenedPackage) async {
         phase = .importing(opened)
-        stage = "Restoring collection…"
+        stage = String(localized: "Restoring collection…")
         opened.close()
         if await app.restoreCollection(request) {
             phase = .done(ImportResult())
         } else {
-            phase = .failed(app.errorMessage ?? "The restore failed.")
+            phase = .failed(app.errorMessage ?? String(localized: "The restore failed."))
             app.errorMessage = nil
         }
     }

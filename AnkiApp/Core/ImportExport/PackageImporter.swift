@@ -11,10 +11,16 @@ struct ImportResult {
     var primaryDeckID: Int64?
 
     var summary: String {
-        var parts = ["\(notesAdded) note\(notesAdded == 1 ? "" : "s") added"]
-        if notesUpdated > 0 { parts.append("\(notesUpdated) updated") }
-        if notesSkipped > 0 { parts.append("\(notesSkipped) already present") }
-        if mediaFiles > 0 { parts.append("\(mediaFiles) media file\(mediaFiles == 1 ? "" : "s")") }
+        var parts = [notesAdded == 1
+            ? String(localized: "1 note added")
+            : String(localized: "\(notesAdded) notes added")]
+        if notesUpdated > 0 { parts.append(String(localized: "\(notesUpdated) updated")) }
+        if notesSkipped > 0 { parts.append(String(localized: "\(notesSkipped) already present")) }
+        if mediaFiles > 0 {
+            parts.append(mediaFiles == 1
+                ? String(localized: "1 media file")
+                : String(localized: "\(mediaFiles) media files"))
+        }
         return parts.joined(separator: ", ")
     }
 }
@@ -29,9 +35,9 @@ enum ImportUpdatePolicy: String, CaseIterable, Identifiable {
 
     var title: String {
         switch self {
-        case .ifNewer: return "If newer"
-        case .always: return "Always"
-        case .never: return "Never"
+        case .ifNewer: return String(localized: "If newer")
+        case .always: return String(localized: "Always")
+        case .never: return String(localized: "Never")
         }
     }
 }

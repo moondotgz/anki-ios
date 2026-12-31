@@ -21,16 +21,18 @@ struct BrowseView: View {
         var id: String { ids.map(String.init).joined(separator: ",") }
     }
 
-    private let presets: [(String, String, String)] = [
-        ("Due today", "is:due", "clock"),
-        ("New", "is:new", "sparkles"),
-        ("Learning", "is:learn", "graduationcap"),
-        ("Suspended", "is:suspended", "pause.circle"),
-        ("Added today", "added:1", "plus.circle"),
-        ("Reviewed today", "rated:1", "checkmark.circle"),
-        ("Flagged", "-flag:0", "flag"),
-        ("Leeches", "tag:leech", "exclamationmark.triangle"),
-    ]
+    private var presets: [(String, String, String)] {
+        [
+            (String(localized: "Due today"), "is:due", "clock"),
+            (String(localized: "New"), "is:new", "sparkles"),
+            (String(localized: "Learning"), "is:learn", "graduationcap"),
+            (String(localized: "Suspended"), "is:suspended", "pause.circle"),
+            (String(localized: "Added today"), "added:1", "plus.circle"),
+            (String(localized: "Reviewed today"), "rated:1", "checkmark.circle"),
+            (String(localized: "Flagged"), "-flag:0", "flag"),
+            (String(localized: "Leeches"), "tag:leech", "exclamationmark.triangle"),
+        ]
+    }
 
     var body: some View {
         NavigationStack {

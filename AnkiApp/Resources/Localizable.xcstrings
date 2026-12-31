@@ -1,0 +1,3776 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%@ hours": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ horas"
+          }
+        }
+      }
+    },
+    "%lld already present": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld já presente(s)"
+          }
+        }
+      }
+    },
+    "%lld media files": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld arquivos de mídia"
+          }
+        }
+      }
+    },
+    "%lld minutes": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld minutos"
+          }
+        }
+      }
+    },
+    "%lld new cards available": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld cartões novos disponíveis"
+          }
+        }
+      }
+    },
+    "%lld notes added": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld notas adicionadas"
+          }
+        }
+      }
+    },
+    "%lld of these notes are already in your collection. Their scheduling is never changed.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld destas notas já estão na sua coleção. O agendamento delas nunca é alterado."
+          }
+        }
+      }
+    },
+    "%lld review cards due": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld cartões de revisão pendentes"
+          }
+        }
+      }
+    },
+    "%lld seconds": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld segundos"
+          }
+        }
+      }
+    },
+    "%lld selected": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld selecionado(s)"
+          }
+        }
+      }
+    },
+    "%lld suspended": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld suspenso(s)"
+          }
+        }
+      }
+    },
+    "%lld updated": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld atualizada(s)"
+          }
+        }
+      }
+    },
+    "%lld-day streak": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sequência de %lld dias"
+          }
+        }
+      }
+    },
+    "(empty)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "(vazio)"
+          }
+        }
+      }
+    },
+    "0 = today, 1 = tomorrow, 1-7 = range": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "0 = hoje, 1 = amanhã, 1-7 = intervalo"
+          }
+        }
+      }
+    },
+    "1 media file": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 arquivo de mídia"
+          }
+        }
+      }
+    },
+    "1 minute": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 minuto"
+          }
+        }
+      }
+    },
+    "1 note added": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 nota adicionada"
+          }
+        }
+      }
+    },
+    "A preset can be shared by several decks. Changes apply to every deck using it.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uma predefinição pode ser compartilhada por vários baralhos. As alterações se aplicam a todos os baralhos que a usam."
+          }
+        }
+      }
+    },
+    "A profile named “%@” already exists.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Já existe um perfil chamado “%@”."
+          }
+        }
+      }
+    },
+    "Accent Colour": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cor de destaque"
+          }
+        }
+      }
+    },
+    "Account": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conta"
+          }
+        }
+      }
+    },
+    "Add": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar"
+          }
+        }
+      }
+    },
+    "Add Note": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar nota"
+          }
+        }
+      }
+    },
+    "Add Preset": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar predefinição"
+          }
+        }
+      }
+    },
+    "Add Profile": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionar perfil"
+          }
+        }
+      }
+    },
+    "Added": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionado"
+          }
+        }
+      }
+    },
+    "Added %lld cards": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld cartões adicionados"
+          }
+        }
+      }
+    },
+    "Added 1 card": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 cartão adicionado"
+          }
+        }
+      }
+    },
+    "Added after every note type's own CSS, on this device only. It isn't synced. Use .nightMode to target dark cards.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionado após o CSS de cada tipo de nota, apenas neste dispositivo. Não é sincronizado. Use .nightMode para cartões escuros."
+          }
+        }
+      }
+    },
+    "Added today": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionados hoje"
+          }
+        }
+      }
+    },
+    "Advanced": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Avançado"
+          }
+        }
+      }
+    },
+    "After reviews": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Após as revisões"
+          }
+        }
+      }
+    },
+    "Again": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Errei"
+          }
+        }
+      }
+    },
+    "All cards in random order (don't reschedule)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos os cartões em ordem aleatória (não reagendar)"
+          }
+        }
+      }
+    },
+    "All cards in this deck and its subdecks will be deleted.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos os cartões deste baralho e de seus sub-baralhos serão excluídos."
+          }
+        }
+      }
+    },
+    "All cards in this package are new.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos os cartões neste pacote são novos."
+          }
+        }
+      }
+    },
+    "All review cards in random order": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Todos os cartões de revisão em ordem aleatória"
+          }
+        }
+      }
+    },
+    "Always": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sempre"
+          }
+        }
+      }
+    },
+    "Always dark": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sempre escuro"
+          }
+        }
+      }
+    },
+    "Always light": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sempre claro"
+          }
+        }
+      }
+    },
+    "An independent client compatible with Anki and AnkiWeb. Anki is a trademark of Ankitects Pty Ltd.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Um cliente independente compatível com Anki e AnkiWeb. Anki é uma marca registrada da Ankitects Pty Ltd."
+          }
+        }
+      }
+    },
+    "Answer Buttons": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Botões de resposta"
+          }
+        }
+      }
+    },
+    "Answers are rescheduled as usual.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As respostas são reagendadas normalmente."
+          }
+        }
+      }
+    },
+    "Answers update the cards' schedule, as in a normal deck.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As respostas atualizam o agendamento dos cartões, como em um baralho normal."
+          }
+        }
+      }
+    },
+    "Answers won't change the schedule.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As respostas não alterarão o agendamento."
+          }
+        }
+      }
+    },
+    "App Icon": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ícone do app"
+          }
+        }
+      }
+    },
+    "Appearance": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aparência"
+          }
+        }
+      }
+    },
+    "Audio & Timer": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Áudio e cronômetro"
+          }
+        }
+      }
+    },
+    "Average time": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo médio"
+          }
+        }
+      }
+    },
+    "Before reviews": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Antes das revisões"
+          }
+        }
+      }
+    },
+    "Berry": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Frutas vermelhas"
+          }
+        }
+      }
+    },
+    "Blue": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Azul"
+          }
+        }
+      }
+    },
+    "Browse": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Navegar"
+          }
+        }
+      }
+    },
+    "Browse Shared Decks": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Explorar baralhos compartilhados"
+          }
+        }
+      }
+    },
+    "Build": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Construir"
+          }
+        }
+      }
+    },
+    "Buried": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enterrado"
+          }
+        }
+      }
+    },
+    "Bury Card": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enterrar cartão"
+          }
+        }
+      }
+    },
+    "Bury Note": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enterrar nota"
+          }
+        }
+      }
+    },
+    "Bury interday learning siblings": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enterrar irmãos de aprendizagem entre dias"
+          }
+        }
+      }
+    },
+    "Bury new siblings": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enterrar irmãos novos"
+          }
+        }
+      }
+    },
+    "Bury review siblings": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enterrar irmãos de revisão"
+          }
+        }
+      }
+    },
+    "Burying": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ocultação temporária"
+          }
+        }
+      }
+    },
+    "Can't Import": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível importar"
+          }
+        }
+      }
+    },
+    "Cancel": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancelar"
+          }
+        }
+      }
+    },
+    "Card Counts": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contagem de cartões"
+          }
+        }
+      }
+    },
+    "Card ID": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID do cartão"
+          }
+        }
+      }
+    },
+    "Card Info": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Informações do cartão"
+          }
+        }
+      }
+    },
+    "Card colours": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cores do cartão"
+          }
+        }
+      }
+    },
+    "Card styling comes from each note type's CSS. These settings adjust it on this device only.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O estilo do cartão vem do CSS de cada tipo de nota. Estes ajustes valem apenas neste dispositivo."
+          }
+        }
+      }
+    },
+    "Card text size": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamanho do texto do cartão"
+          }
+        }
+      }
+    },
+    "Card type": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tipo de cartão"
+          }
+        }
+      }
+    },
+    "Cards": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartões"
+          }
+        }
+      }
+    },
+    "Cards you answered Again on in the last %lld days. Answers are rescheduled.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartões respondidos como Errei nos últimos %lld dias. As respostas são reagendadas."
+          }
+        }
+      }
+    },
+    "Cards you answered Again on in the last day. Answers are rescheduled.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartões respondidos como Errei no último dia. As respostas são reagendadas."
+          }
+        }
+      }
+    },
+    "Change Deck": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alterar baralho"
+          }
+        }
+      }
+    },
+    "Check Database": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verificar banco de dados"
+          }
+        }
+      }
+    },
+    "Classic": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clássico"
+          }
+        }
+      }
+    },
+    "Classic also has dark and tinted versions for iOS home screen styles.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O ícone Clássico também possui versões escura e com tonalidade para os estilos de tela de início do iOS."
+          }
+        }
+      }
+    },
+    "Clear glass": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vidro transparente"
+          }
+        }
+      }
+    },
+    "Close": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fechar"
+          }
+        }
+      }
+    },
+    "Cloze": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Omissão"
+          }
+        }
+      }
+    },
+    "Collection": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coleção"
+          }
+        }
+      }
+    },
+    "Collection Restored": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coleção restaurada"
+          }
+        }
+      }
+    },
+    "Colour due counts": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Colorir contagens pendentes"
+          }
+        }
+      }
+    },
+    "Compact": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Compacto"
+          }
+        }
+      }
+    },
+    "Congratulations!": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parabéns!"
+          }
+        }
+      }
+    },
+    "Correct: %lld%%  ·  Again: %lld": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Corretos: %lld%%  ·  Errei: %lld"
+          }
+        }
+      }
+    },
+    "Couldn't open the collection: %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível abrir a coleção: %@"
+          }
+        }
+      }
+    },
+    "Couldn't read “%@”: %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não foi possível ler “%@”: %@"
+          }
+        }
+      }
+    },
+    "Create": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Criar"
+          }
+        }
+      }
+    },
+    "Create Filtered Deck": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Criar baralho filtrado"
+          }
+        }
+      }
+    },
+    "Create Filtered Deck from Search": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Criar baralho filtrado da busca"
+          }
+        }
+      }
+    },
+    "Create an AnkiWeb account": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Criar uma conta no AnkiWeb"
+          }
+        }
+      }
+    },
+    "Custom Card CSS": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CSS personalizado do cartão"
+          }
+        }
+      }
+    },
+    "Custom Study": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estudo personalizado"
+          }
+        }
+      }
+    },
+    "Daily Limits": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limites diários"
+          }
+        }
+      }
+    },
+    "Dark": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escuro"
+          }
+        }
+      }
+    },
+    "Database problems found: %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Problemas encontrados no banco de dados: %@"
+          }
+        }
+      }
+    },
+    "Database rebuilt and optimized.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Banco de dados reconstruído e otimizado."
+          }
+        }
+      }
+    },
+    "Days ago": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dias atrás"
+          }
+        }
+      }
+    },
+    "Days from now": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dias a partir de hoje"
+          }
+        }
+      }
+    },
+    "Days from today. Add ! to also set the interval, e.g. 7!": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dias a partir de hoje. Adicione ! para também definir o intervalo, ex.: 7!"
+          }
+        }
+      }
+    },
+    "Deck": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baralho"
+          }
+        }
+      }
+    },
+    "Deck List": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lista de baralhos"
+          }
+        }
+      }
+    },
+    "Deck Options": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opções do baralho"
+          }
+        }
+      }
+    },
+    "Decks": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baralhos"
+          }
+        }
+      }
+    },
+    "Decreasing intervals": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intervalos decrescentes"
+          }
+        }
+      }
+    },
+    "Delete": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excluir"
+          }
+        }
+      }
+    },
+    "Delete Deck and Cards": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excluir baralho e cartões"
+          }
+        }
+      }
+    },
+    "Delete Note": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excluir nota"
+          }
+        }
+      }
+    },
+    "Delete Notes": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excluir notas"
+          }
+        }
+      }
+    },
+    "Delete Profile": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excluir perfil"
+          }
+        }
+      }
+    },
+    "Delete this note and all its cards?": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excluir esta nota e todos os seus cartões?"
+          }
+        }
+      }
+    },
+    "Delete “%@”?": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Excluir “%@”?"
+          }
+        }
+      }
+    },
+    "Done": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Concluído"
+          }
+        }
+      }
+    },
+    "Download": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baixar"
+          }
+        }
+      }
+    },
+    "Download from AnkiWeb": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baixar do AnkiWeb"
+          }
+        }
+      }
+    },
+    "Downloading from AnkiWeb…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baixando do AnkiWeb…"
+          }
+        }
+      }
+    },
+    "Due": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vencimento"
+          }
+        }
+      }
+    },
+    "Due cards only": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apenas cartões pendentes"
+          }
+        }
+      }
+    },
+    "Due today": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pendentes hoje"
+          }
+        }
+      }
+    },
+    "Each profile has its own decks, media and AnkiWeb account. Swipe a profile to rename or delete it.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cada perfil tem seus próprios baralhos, mídia e conta AnkiWeb. Deslize um perfil para renomear ou excluir."
+          }
+        }
+      }
+    },
+    "Ease": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Facilidade"
+          }
+        }
+      }
+    },
+    "Easy": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fácil"
+          }
+        }
+      }
+    },
+    "Easy bonus": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bônus de fácil"
+          }
+        }
+      }
+    },
+    "Easy interval (days)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intervalo fácil (dias)"
+          }
+        }
+      }
+    },
+    "Edit Filter": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar filtro"
+          }
+        }
+      }
+    },
+    "Edit Note": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editar nota"
+          }
+        }
+      }
+    },
+    "Email": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-mail"
+          }
+        }
+      }
+    },
+    "Empty": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esvaziar"
+          }
+        }
+      }
+    },
+    "Error": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erro"
+          }
+        }
+      }
+    },
+    "Export as .apkg": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exportar como .apkg"
+          }
+        }
+      }
+    },
+    "Filter": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtro"
+          }
+        }
+      }
+    },
+    "Filtered": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtrado"
+          }
+        }
+      }
+    },
+    "Filtered Deck": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Baralho filtrado"
+          }
+        }
+      }
+    },
+    "Filters": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filtros"
+          }
+        }
+      }
+    },
+    "First review": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Primeira revisão"
+          }
+        }
+      }
+    },
+    "Flag": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bandeira"
+          }
+        }
+      }
+    },
+    "Flagged": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Com bandeira"
+          }
+        }
+      }
+    },
+    "Follow theme": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seguir o tema"
+          }
+        }
+      }
+    },
+    "Forecast, next 30 days": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Previsão, próximos 30 dias"
+          }
+        }
+      }
+    },
+    "Forest": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Floresta"
+          }
+        }
+      }
+    },
+    "Forget": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esquecer"
+          }
+        }
+      }
+    },
+    "Get Shared Decks": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obter baralhos compartilhados"
+          }
+        }
+      }
+    },
+    "Good": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bom"
+          }
+        }
+      }
+    },
+    "Graduating interval (days)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intervalo de graduação (dias)"
+          }
+        }
+      }
+    },
+    "Graphite": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grafite"
+          }
+        }
+      }
+    },
+    "Green": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verde"
+          }
+        }
+      }
+    },
+    "Haptic feedback": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Resposta tátil"
+          }
+        }
+      }
+    },
+    "Hard": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Difícil"
+          }
+        }
+      }
+    },
+    "Hard interval": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intervalo difícil"
+          }
+        }
+      }
+    },
+    "If newer": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Se mais recente"
+          }
+        }
+      }
+    },
+    "Import %lld Note%@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importar %lld nota%@"
+          }
+        }
+      }
+    },
+    "Import Complete": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importação concluída"
+          }
+        }
+      }
+    },
+    "Import Deck": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importar baralho"
+          }
+        }
+      }
+    },
+    "Import Deck (.apkg)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importar baralho (.apkg)"
+          }
+        }
+      }
+    },
+    "Import a Deck": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importar um baralho"
+          }
+        }
+      }
+    },
+    "Import failed: %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falha na importação: %@"
+          }
+        }
+      }
+    },
+    "Importing…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Importando…"
+          }
+        }
+      }
+    },
+    "Include learning progress": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incluir progresso de aprendizagem"
+          }
+        }
+      }
+    },
+    "Include scheduling in export": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Incluir agendamento na exportação"
+          }
+        }
+      }
+    },
+    "Increase by": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aumentar em"
+          }
+        }
+      }
+    },
+    "Increase today's new card limit": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aumentar o limite de cartões novos de hoje"
+          }
+        }
+      }
+    },
+    "Increase today's review card limit": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aumentar o limite de revisões de hoje"
+          }
+        }
+      }
+    },
+    "Increasing intervals": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intervalos crescentes"
+          }
+        }
+      }
+    },
+    "Indigo": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Índigo"
+          }
+        }
+      }
+    },
+    "Info": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Info"
+          }
+        }
+      }
+    },
+    "Insertion order": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordem de inserção"
+          }
+        }
+      }
+    },
+    "Interval": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intervalo"
+          }
+        }
+      }
+    },
+    "Interval modifier": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modificador de intervalo"
+          }
+        }
+      }
+    },
+    "Its collection and media on this device are deleted. Anything already synced stays on AnkiWeb.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A coleção e a mídia deste perfil neste dispositivo serão excluídas. Tudo o que já foi sincronizado permanece no AnkiWeb."
+          }
+        }
+      }
+    },
+    "Keep practicing: study more new or review cards, review ahead, go over forgotten cards, or cram by tag.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue praticando: estude mais cartões novos ou de revisão, revise adiantado, repasse cartões esquecidos ou estude por etiqueta."
+          }
+        }
+      }
+    },
+    "Keeps %lld studied cards’ intervals and %lld reviews. Turn off to start every card as new.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mantém os intervalos de %lld cartões estudados e %lld revisões. Desative para começar todos os cartões como novos."
+          }
+        }
+      }
+    },
+    "Lapses": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lapsos"
+          }
+        }
+      }
+    },
+    "Large": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Grande"
+          }
+        }
+      }
+    },
+    "Last / next": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Últimos / próximos"
+          }
+        }
+      }
+    },
+    "Latest added first": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adicionados mais recentemente primeiro"
+          }
+        }
+      }
+    },
+    "Latest review": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Última revisão"
+          }
+        }
+      }
+    },
+    "Learn": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aprender"
+          }
+        }
+      }
+    },
+    "Learn ahead limit: %lld min": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limite para aprender antes: %lld min"
+          }
+        }
+      }
+    },
+    "Learning": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aprendendo"
+          }
+        }
+      }
+    },
+    "Learning steps": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etapas de aprendizagem"
+          }
+        }
+      }
+    },
+    "Leave empty to use AnkiWeb. Works with Anki's built-in sync server. Log out and in again after changing it.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deixe em branco para usar o AnkiWeb. Funciona com o servidor de sincronização integrado do Anki. Saia e entre novamente após alterar."
+          }
+        }
+      }
+    },
+    "Leech action": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ação para sanguessuga"
+          }
+        }
+      }
+    },
+    "Leech threshold": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limite de sanguessuga"
+          }
+        }
+      }
+    },
+    "Leeches": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sanguessugas"
+          }
+        }
+      }
+    },
+    "Light": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claro"
+          }
+        }
+      }
+    },
+    "Limit to": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Limitar a"
+          }
+        }
+      }
+    },
+    "Log Out": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sair"
+          }
+        }
+      }
+    },
+    "Manage Profiles…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gerenciar perfis…"
+          }
+        }
+      }
+    },
+    "Manual": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manual"
+          }
+        }
+      }
+    },
+    "Mark Note": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Marcar nota"
+          }
+        }
+      }
+    },
+    "Mature": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Maduros"
+          }
+        }
+      }
+    },
+    "Maximum answer seconds": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Segundos máximos para resposta"
+          }
+        }
+      }
+    },
+    "Maximum interval (days)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intervalo máximo (dias)"
+          }
+        }
+      }
+    },
+    "Maximum reviews/day": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Máximo de revisões/dia"
+          }
+        }
+      }
+    },
+    "Media": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mídia"
+          }
+        }
+      }
+    },
+    "Midnight": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meia-noite"
+          }
+        }
+      }
+    },
+    "Minimum interval (days)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Intervalo mínimo (dias)"
+          }
+        }
+      }
+    },
+    "Mint": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menta"
+          }
+        }
+      }
+    },
+    "Mix with reviews": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Misturar com revisões"
+          }
+        }
+      }
+    },
+    "Mono": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mono"
+          }
+        }
+      }
+    },
+    "More": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mais"
+          }
+        }
+      }
+    },
+    "More learning cards are due %@ from now.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mais cartões em aprendizagem vencerão daqui a %@."
+          }
+        }
+      }
+    },
+    "Most lapses": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mais lapsos"
+          }
+        }
+      }
+    },
+    "Move to Deck": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mover para baralho"
+          }
+        }
+      }
+    },
+    "Name": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nome"
+          }
+        }
+      }
+    },
+    "Never": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nunca"
+          }
+        }
+      }
+    },
+    "New": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novos"
+          }
+        }
+      }
+    },
+    "New #%lld": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novo #%lld"
+          }
+        }
+      }
+    },
+    "New Cards": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartões novos"
+          }
+        }
+      }
+    },
+    "New Deck": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novo baralho"
+          }
+        }
+      }
+    },
+    "New Filtered Deck": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novo baralho filtrado"
+          }
+        }
+      }
+    },
+    "New Preset": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nova predefinição"
+          }
+        }
+      }
+    },
+    "New Profile": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novo perfil"
+          }
+        }
+      }
+    },
+    "New cards": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartões novos"
+          }
+        }
+      }
+    },
+    "New cards added in the last %lld days. Previewing doesn't change their schedule.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartões novos adicionados nos últimos %lld dias. A pré-visualização não altera o agendamento."
+          }
+        }
+      }
+    },
+    "New cards added in the last day. Previewing doesn't change their schedule.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartões novos adicionados no último dia. A pré-visualização não altera o agendamento."
+          }
+        }
+      }
+    },
+    "New cards only": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apenas cartões novos"
+          }
+        }
+      }
+    },
+    "New cards/day": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartões novos/dia"
+          }
+        }
+      }
+    },
+    "New decks: %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novos baralhos: %@"
+          }
+        }
+      }
+    },
+    "New interval": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Novo intervalo"
+          }
+        }
+      }
+    },
+    "Next day starts at %lld:00": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O próximo dia começa às %lld:00"
+          }
+        }
+      }
+    },
+    "No": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não"
+          }
+        }
+      }
+    },
+    "No Decks": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum baralho"
+          }
+        }
+      }
+    },
+    "No cards have been studied today.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum cartão foi estudado hoje."
+          }
+        }
+      }
+    },
+    "No cards matched. The deck was saved; change the search and rebuild it.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhum cartão correspondeu. O baralho foi salvo; altere a busca e reconstrua-o."
+          }
+        }
+      }
+    },
+    "No tags selected: all cards in the deck are included.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nenhuma etiqueta selecionada: todos os cartões do baralho são incluídos."
+          }
+        }
+      }
+    },
+    "Not signed in": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Não conectado"
+          }
+        }
+      }
+    },
+    "Note ID": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ID da nota"
+          }
+        }
+      }
+    },
+    "Note Types": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tipos de nota"
+          }
+        }
+      }
+    },
+    "Note type": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tipo de nota"
+          }
+        }
+      }
+    },
+    "Notes": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Notas"
+          }
+        }
+      }
+    },
+    "Nothing Due": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nada pendente"
+          }
+        }
+      }
+    },
+    "OK": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
+        }
+      }
+    },
+    "Oldest seen first": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vistos há mais tempo primeiro"
+          }
+        }
+      }
+    },
+    "One-Way Sync": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronização unidirecional"
+          }
+        }
+      }
+    },
+    "One-Way Sync Required": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronização unidirecional necessária"
+          }
+        }
+      }
+    },
+    "Option": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opção"
+          }
+        }
+      }
+    },
+    "Options": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opções"
+          }
+        }
+      }
+    },
+    "Orange": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Laranja"
+          }
+        }
+      }
+    },
+    "Order": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordem"
+          }
+        }
+      }
+    },
+    "Order added": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordem de adição"
+          }
+        }
+      }
+    },
+    "Order due": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordem de vencimento"
+          }
+        }
+      }
+    },
+    "Overview & Options": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Visão geral e opções"
+          }
+        }
+      }
+    },
+    "Password": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Senha"
+          }
+        }
+      }
+    },
+    "Pink": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rosa"
+          }
+        }
+      }
+    },
+    "Play audio automatically": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reproduzir áudio automaticamente"
+          }
+        }
+      }
+    },
+    "Preset": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Predefinição"
+          }
+        }
+      }
+    },
+    "Preview mode: answers don't change the schedule. Again shows a card again; other answers return it to its deck.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modo de pré-visualização: as respostas não alteram o agendamento. Errei mostra o cartão novamente; outras respostas o devolvem ao baralho."
+          }
+        }
+      }
+    },
+    "Preview new cards": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pré-visualizar cartões novos"
+          }
+        }
+      }
+    },
+    "Profile: %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perfil: %@"
+          }
+        }
+      }
+    },
+    "Profiles": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perfis"
+          }
+        }
+      }
+    },
+    "Purple": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Roxo"
+          }
+        }
+      }
+    },
+    "Random": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aleatória"
+          }
+        }
+      }
+    },
+    "Reading “%@”…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lendo “%@”…"
+          }
+        }
+      }
+    },
+    "Rebuild": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reconstruir"
+          }
+        }
+      }
+    },
+    "Red": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vermelho"
+          }
+        }
+      }
+    },
+    "Regular": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Normal"
+          }
+        }
+      }
+    },
+    "Relative overdueness": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atraso relativo"
+          }
+        }
+      }
+    },
+    "Relearning": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reaprendendo"
+          }
+        }
+      }
+    },
+    "Relearning steps": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etapas de reaprendizagem"
+          }
+        }
+      }
+    },
+    "Removed %lld orphaned cards.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld cartões órfãos removidos."
+          }
+        }
+      }
+    },
+    "Rename": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Renomear"
+          }
+        }
+      }
+    },
+    "Rename Deck": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Renomear baralho"
+          }
+        }
+      }
+    },
+    "Rename Profile": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Renomear perfil"
+          }
+        }
+      }
+    },
+    "Replace AnkiWeb's copy with this device's collection?": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Substituir a cópia do AnkiWeb pela coleção deste dispositivo?"
+          }
+        }
+      }
+    },
+    "Replace Collection": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Substituir coleção"
+          }
+        }
+      }
+    },
+    "Replace this device's collection with AnkiWeb's copy?": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Substituir a coleção deste dispositivo pela cópia do AnkiWeb?"
+          }
+        }
+      }
+    },
+    "Replace your collection with this backup?": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Substituir sua coleção por este backup?"
+          }
+        }
+      }
+    },
+    "Replay Audio": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reproduzir áudio novamente"
+          }
+        }
+      }
+    },
+    "Require one of these tags": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exigir uma destas etiquetas"
+          }
+        }
+      }
+    },
+    "Reschedule cards based on my answers": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reagendar cartões com base nas minhas respostas"
+          }
+        }
+      }
+    },
+    "Rescheduled": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reagendado"
+          }
+        }
+      }
+    },
+    "Reset Appearance": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redefinir aparência"
+          }
+        }
+      }
+    },
+    "Restore Backup (.colpkg)": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurar backup (.colpkg)"
+          }
+        }
+      }
+    },
+    "Restore Collection": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurar coleção"
+          }
+        }
+      }
+    },
+    "Restore failed: %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Falha na restauração: %@"
+          }
+        }
+      }
+    },
+    "Restoring collection…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restaurando coleção…"
+          }
+        }
+      }
+    },
+    "Restoring replaces every deck, note and review on this device with the contents of this backup.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A restauração substitui todos os baralhos, notas e revisões deste dispositivo pelo conteúdo deste backup."
+          }
+        }
+      }
+    },
+    "Review": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revisão"
+          }
+        }
+      }
+    },
+    "Review History": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Histórico de revisões"
+          }
+        }
+      }
+    },
+    "Review ahead": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revisar adiantado"
+          }
+        }
+      }
+    },
+    "Review cards due in the next %lld days.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartões de revisão que vencem nos próximos %lld dias."
+          }
+        }
+      }
+    },
+    "Review cards due in the next day.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cartões de revisão que vencem no próximo dia."
+          }
+        }
+      }
+    },
+    "Review forgotten cards": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revisar cartões esquecidos"
+          }
+        }
+      }
+    },
+    "Reviewed today": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revisados hoje"
+          }
+        }
+      }
+    },
+    "Reviews": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revisões"
+          }
+        }
+      }
+    },
+    "Reviews, last 30 days": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Revisões, últimos 30 dias"
+          }
+        }
+      }
+    },
+    "Save": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Salvar"
+          }
+        }
+      }
+    },
+    "Scope": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escopo"
+          }
+        }
+      }
+    },
+    "Search": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar"
+          }
+        }
+      }
+    },
+    "Search, e.g. deck:French is:due": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Buscar, ex.: deck:French is:due"
+          }
+        }
+      }
+    },
+    "Second filter": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Segundo filtro"
+          }
+        }
+      }
+    },
+    "Select": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Selecionar"
+          }
+        }
+      }
+    },
+    "Self-Hosted Sync Server": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Servidor de sincronização próprio"
+          }
+        }
+      }
+    },
+    "Sequential": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sequencial"
+          }
+        }
+      }
+    },
+    "Set": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Definir"
+          }
+        }
+      }
+    },
+    "Set Due Date": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Definir data de vencimento"
+          }
+        }
+      }
+    },
+    "Settings": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajustes"
+          }
+        }
+      }
+    },
+    "Show Answer": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar resposta"
+          }
+        }
+      }
+    },
+    "Show answer times on buttons": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar intervalos nos botões"
+          }
+        }
+      }
+    },
+    "Show remaining card count": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mostrar contagem restante de cartões"
+          }
+        }
+      }
+    },
+    "Sign In": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrar"
+          }
+        }
+      }
+    },
+    "Sign In to AnkiWeb": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrar no AnkiWeb"
+          }
+        }
+      }
+    },
+    "Signed in": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conectado"
+          }
+        }
+      }
+    },
+    "Signing in…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entrando…"
+          }
+        }
+      }
+    },
+    "Size": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tamanho"
+          }
+        }
+      }
+    },
+    "Solid colour": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cor sólida"
+          }
+        }
+      }
+    },
+    "Starting ease": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Facilidade inicial"
+          }
+        }
+      }
+    },
+    "State": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estado"
+          }
+        }
+      }
+    },
+    "Statistics": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estatísticas"
+          }
+        }
+      }
+    },
+    "Stats": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estatísticas"
+          }
+        }
+      }
+    },
+    "Steps are separated by spaces, e.g. “1m 10m 1d”.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As etapas são separadas por espaços, ex.: “1m 10m 1d”."
+          }
+        }
+      }
+    },
+    "Steps must be numbers followed by s, m, h or d, separated by spaces.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "As etapas devem ser números seguidos por s, m, h ou d, separados por espaços."
+          }
+        }
+      }
+    },
+    "Studied %lld cards in %@.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld cartões estudados em %@."
+          }
+        }
+      }
+    },
+    "Study": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estudar"
+          }
+        }
+      }
+    },
+    "Study Now": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estudar agora"
+          }
+        }
+      }
+    },
+    "Study by card state or tag": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estudar por estado do cartão ou etiqueta"
+          }
+        }
+      }
+    },
+    "Style": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Estilo"
+          }
+        }
+      }
+    },
+    "Sunset": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pôr do sol"
+          }
+        }
+      }
+    },
+    "Suspend": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suspender"
+          }
+        }
+      }
+    },
+    "Suspend Card": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suspender cartão"
+          }
+        }
+      }
+    },
+    "Suspend Note": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suspender nota"
+          }
+        }
+      }
+    },
+    "Suspended": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suspenso"
+          }
+        }
+      }
+    },
+    "Sync": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizar"
+          }
+        }
+      }
+    },
+    "Sync Now": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizar agora"
+          }
+        }
+      }
+    },
+    "Sync media": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizar mídia"
+          }
+        }
+      }
+    },
+    "Sync protocol": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Protocolo de sincronização"
+          }
+        }
+      }
+    },
+    "Sync when opening the app": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizar ao abrir o app"
+          }
+        }
+      }
+    },
+    "Sync with AnkiWeb": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizar com o AnkiWeb"
+          }
+        }
+      }
+    },
+    "Sync with AnkiWeb, import a deck, or add a note to get started.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronize com o AnkiWeb, importe um baralho ou adicione uma nota para começar."
+          }
+        }
+      }
+    },
+    "Syncing media…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizando mídia…"
+          }
+        }
+      }
+    },
+    "Syncing…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sincronizando…"
+          }
+        }
+      }
+    },
+    "System": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sistema"
+          }
+        }
+      }
+    },
+    "Tag Only": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apenas etiqueta"
+          }
+        }
+      }
+    },
+    "Tags": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etiquetas"
+          }
+        }
+      }
+    },
+    "Tap card to show answer": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tocar no cartão para mostrar a resposta"
+          }
+        }
+      }
+    },
+    "Teal": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verde-azulado"
+          }
+        }
+      }
+    },
+    "The import failed.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A importação falhou."
+          }
+        }
+      }
+    },
+    "The new profile starts with an empty collection. Sign in to AnkiWeb to download yours.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O novo perfil começa com uma coleção vazia. Entre no AnkiWeb para baixar a sua."
+          }
+        }
+      }
+    },
+    "The restore failed.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A restauração falhou."
+          }
+        }
+      }
+    },
+    "Theme": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tema"
+          }
+        }
+      }
+    },
+    "This can't be undone.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Isso não pode ser desfeito."
+          }
+        }
+      }
+    },
+    "This card no longer exists.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este cartão não existe mais."
+          }
+        }
+      }
+    },
+    "Tinted glass": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vidro colorido"
+          }
+        }
+      }
+    },
+    "To Review": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Para revisar"
+          }
+        }
+      }
+    },
+    "Today": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hoje"
+          }
+        }
+      }
+    },
+    "Toggle Mark": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alternar marcação"
+          }
+        }
+      }
+    },
+    "Total time": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tempo total"
+          }
+        }
+      }
+    },
+    "Turquoise": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turquesa"
+          }
+        }
+      }
+    },
+    "Type": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tipo"
+          }
+        }
+      }
+    },
+    "Undo": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desfazer"
+          }
+        }
+      }
+    },
+    "Unmark Note": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Desmarcar nota"
+          }
+        }
+      }
+    },
+    "Unsuspend": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reativar"
+          }
+        }
+      }
+    },
+    "Update existing notes": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Atualizar notas existentes"
+          }
+        }
+      }
+    },
+    "Upload": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviar"
+          }
+        }
+      }
+    },
+    "Upload to AnkiWeb": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviar para o AnkiWeb"
+          }
+        }
+      }
+    },
+    "Uploading to AnkiWeb…": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enviando para o AnkiWeb…"
+          }
+        }
+      }
+    },
+    "Use :: to make a subdeck, e.g. Languages::Spanish.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use :: para criar um sub-baralho, ex.: Idiomas::Espanhol."
+          }
+        }
+      }
+    },
+    "Use your free AnkiWeb account to keep your cards in sync with Anki on your computer and other devices.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use sua conta gratuita do AnkiWeb para manter seus cartões sincronizados com o Anki no computador e em outros dispositivos."
+          }
+        }
+      }
+    },
+    "Uses the same search syntax as the browser, e.g. deck:French is:due, tag:verbs, rated:7:1, prop:ivl>=10.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usa a mesma sintaxe de busca do navegador, ex.: deck:French is:due, tag:verbs, rated:7:1, prop:ivl>=10."
+          }
+        }
+      }
+    },
+    "Using custom sync server %@": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Usando servidor de sincronização personalizado %@"
+          }
+        }
+      }
+    },
+    "Version": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versão"
+          }
+        }
+      }
+    },
+    "Wait for the current sync or import to finish before switching profiles.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aguarde o término da sincronização ou importação atual antes de trocar de perfil."
+          }
+        }
+      }
+    },
+    "Whole Collection": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coleção inteira"
+          }
+        }
+      }
+    },
+    "Yellow": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Amarelo"
+          }
+        }
+      }
+    },
+    "Yes": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sim"
+          }
+        }
+      }
+    },
+    "You have finished this deck for now.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Você concluiu este baralho por enquanto."
+          }
+        }
+      }
+    },
+    "Young": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jovens"
+          }
+        }
+      }
+    },
+    "Your collection was changed in a way that can't be merged (for example, a note type was modified, or this device has never synced). Choose which copy to keep. The other will be replaced.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sua coleção foi alterada de uma forma que não pode ser mesclada (por exemplo, um tipo de nota foi modificado ou este dispositivo nunca sincronizou). Escolha qual cópia manter. A outra será substituída."
+          }
+        }
+      }
+    },
+    "Your next sync will ask whether to upload the restored collection to AnkiWeb.": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sua próxima sincronização perguntará se deseja enviar a coleção restaurada para o AnkiWeb."
+          }
+        }
+      }
+    },
+    "cards": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "cartões"
+          }
+        }
+      }
+    },
+    "cards max": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "cartões no máx."
+          }
+        }
+      }
+    },
+    "days": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "dias"
+          }
+        }
+      }
+    },
+    "space separated": {
+      "localizations": {
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "separadas por espaço"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

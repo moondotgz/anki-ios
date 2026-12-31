@@ -360,10 +360,10 @@ struct StudyView: View {
         GlassEffectContainer(spacing: 10) {
             if model.showingAnswer {
                 HStack(spacing: 8) {
-                    answerButton(1, "Again", .red, key: "1")
-                    answerButton(2, "Hard", .orange, key: "2")
-                    answerButton(3, "Good", .green, key: "3")
-                    answerButton(4, "Easy", .blue, key: "4")
+                    answerButton(1, String(localized: "Again"), .red, key: "1")
+                    answerButton(2, String(localized: "Hard"), .orange, key: "2")
+                    answerButton(3, String(localized: "Good"), .green, key: "3")
+                    answerButton(4, String(localized: "Easy"), .blue, key: "4")
                 }
                 .transition(.opacity.combined(with: .scale(scale: 0.95)))
             } else {
@@ -482,11 +482,17 @@ struct Flag: Identifiable {
     let name: String
     var id: Int { value }
 
-    static let all = [
-        Flag(value: 1, name: "Red"), Flag(value: 2, name: "Orange"), Flag(value: 3, name: "Green"),
-        Flag(value: 4, name: "Blue"), Flag(value: 5, name: "Pink"), Flag(value: 6, name: "Turquoise"),
-        Flag(value: 7, name: "Purple"),
-    ]
+    static var all: [Flag] {
+        [
+            Flag(value: 1, name: String(localized: "Red")),
+            Flag(value: 2, name: String(localized: "Orange")),
+            Flag(value: 3, name: String(localized: "Green")),
+            Flag(value: 4, name: String(localized: "Blue")),
+            Flag(value: 5, name: String(localized: "Pink")),
+            Flag(value: 6, name: String(localized: "Turquoise")),
+            Flag(value: 7, name: String(localized: "Purple")),
+        ]
+    }
 
     static func color(_ value: Int) -> Color? {
         switch value {

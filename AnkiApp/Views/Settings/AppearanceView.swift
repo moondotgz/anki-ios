@@ -195,8 +195,14 @@ struct AnswerButtonsPreview: View {
     var body: some View {
         GlassEffectContainer(spacing: 8) {
             HStack(spacing: 8) {
-                ForEach(Array(zip(["Again", "Hard", "Good", "Easy"], [Color.red, .orange, .green, .blue])), id: \.0) { title, color in
-                    AnswerButtonLabel(title: title, interval: ["<1m", "6m", "10m", "4d"][["Again", "Hard", "Good", "Easy"].firstIndex(of: title)!],
+                let items: [(String, String, Color)] = [
+                    (String(localized: "Again"), "<1m", .red),
+                    (String(localized: "Hard"), "6m", .orange),
+                    (String(localized: "Good"), "10m", .green),
+                    (String(localized: "Easy"), "4d", .blue),
+                ]
+                ForEach(items, id: \.0) { title, interval, color in
+                    AnswerButtonLabel(title: title, interval: interval,
                                       color: color, style: style, size: size, showInterval: true)
                 }
             }

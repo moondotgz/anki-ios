@@ -14,12 +14,12 @@ struct CustomStudyView: View {
 
         var title: String {
             switch self {
-            case .increaseNew: return "Increase today's new card limit"
-            case .increaseReview: return "Increase today's review card limit"
-            case .forgotten: return "Review forgotten cards"
-            case .reviewAhead: return "Review ahead"
-            case .previewNew: return "Preview new cards"
-            case .cram: return "Study by card state or tag"
+            case .increaseNew: return String(localized: "Increase today's new card limit")
+            case .increaseReview: return String(localized: "Increase today's review card limit")
+            case .forgotten: return String(localized: "Review forgotten cards")
+            case .reviewAhead: return String(localized: "Review ahead")
+            case .previewNew: return String(localized: "Preview new cards")
+            case .cram: return String(localized: "Study by card state or tag")
             }
         }
 
@@ -36,9 +36,9 @@ struct CustomStudyView: View {
 
         var unit: String {
             switch self {
-            case .increaseNew, .increaseReview: return "cards"
-            case .cram: return "cards max"
-            default: return "days"
+            case .increaseNew, .increaseReview: return String(localized: "cards")
+            case .cram: return String(localized: "cards max")
+            default: return String(localized: "days")
             }
         }
 
@@ -86,11 +86,11 @@ struct CustomStudyView: View {
         switch option {
         case .increaseNew:
             let n = (try? col.db.int("select count() from cards where did in (\(ids)) and queue = 0")) ?? 0
-            return "\(n) new cards available"
+            return String(localized: "\(n) new cards available")
         case .increaseReview:
             let today = Scheduler(collection: col).today
             let n = (try? col.db.int("select count() from cards where did in (\(ids)) and queue = 2 and due <= ?", today)) ?? 0
-            return "\(n) review cards due"
+            return String(localized: "\(n) review cards due")
         default:
             return nil
         }
@@ -185,10 +185,22 @@ struct CustomStudyView: View {
 
     private var footer: String {
         switch option {
-        case .forgotten: return "Cards you answered Again on in the last \(amount) day\(amount == 1 ? "" : "s"). Answers are rescheduled."
-        case .reviewAhead: return "Review cards due in the next \(amount) day\(amount == 1 ? "" : "s")."
-        case .previewNew: return "New cards added in the last \(amount) day\(amount == 1 ? "" : "s"). Previewing doesn't change their schedule."
-        case .cram: return cramState == .allRandom ? "Answers won't change the schedule." : "Answers are rescheduled as usual."
+        case .forgotten:
+            return amount == 1
+                ? String(localized: "Cards you answered Again on in the last day. Answers are rescheduled.")
+                : String(localized: "Cards you answered Again on in the last \(amount) days. Answers are rescheduled.")
+        case .reviewAhead:
+            return amount == 1
+                ? String(localized: "Review cards due in the next day.")
+                : String(localized: "Review cards due in the next \(amount) days.")
+        case .previewNew:
+            return amount == 1
+                ? String(localized: "New cards added in the last day. Previewing doesn't change their schedule.")
+                : String(localized: "New cards added in the last \(amount) days. Previewing doesn't change their schedule.")
+        case .cram:
+            return cramState == .allRandom
+                ? String(localized: "Answers won't change the schedule.")
+                : String(localized: "Answers are rescheduled as usual.")
         default: return ""
         }
     }
@@ -329,7 +341,7 @@ struct FilteredDeckEditor: View {
             let id = try col.saveFilteredDeck(id: deckID, name: name, terms: terms, reschedule: reschedule)
             app.refresh()
             if try col.db.int("select count() from cards where did = ?", id) == 0 {
-                error = "No cards matched. The deck was saved; change the search and rebuild it."
+                error = String(localized: "No cards matched. The deck was saved; change the search and rebuild it.")
                 return
             }
             dismiss()
@@ -415,9 +427,9 @@ struct CardInfoView: View {
 
     private func dueText(_ c: Card, today: Int) -> String {
         switch c.queue {
-        case CardQueue.new: return "New #\(c.odid != 0 ? c.odue : c.due)"
-        case CardQueue.suspended: return "Suspended"
-        case CardQueue.userBuried, CardQueue.schedBuried: return "Buried"
+        case CardQueue.new: return String(localized: "New #\(c.odid != 0 ? c.odue : c.due)")
+        case CardQueue.suspended: return String(localized: "Suspended")
+        case CardQueue.userBuried, CardQueue.schedBuried: return String(localized: "Buried")
         case CardQueue.learn: return Self.date(c.due, time: true)
         default:
             let due = c.odid != 0 && c.odue != 0 ? c.odue : c.due
@@ -432,11 +444,11 @@ struct CardInfoView: View {
 
     static func rating(_ ease: Int) -> String {
         switch ease {
-        case 1: return "Again"
-        case 2: return "Hard"
-        case 3: return "Good"
-        case 4: return "Easy"
-        default: return "Manual"
+        case 1: return String(localized: "Again")
+        case 2: return String(localized: "Hard")
+        case 3: return String(localized: "Good")
+        case 4: return String(localized: "Easy")
+        default: return String(localized: "Manual")
         }
     }
 
@@ -452,12 +464,12 @@ struct CardInfoView: View {
 
     static func kind(_ type: Int) -> String {
         switch type {
-        case 0: return "Learning"
-        case 1: return "Review"
-        case 2: return "Relearning"
-        case 3: return "Filtered"
-        case 4: return "Manual"
-        default: return "Rescheduled"
+        case 0: return String(localized: "Learning")
+        case 1: return String(localized: "Review")
+        case 2: return String(localized: "Relearning")
+        case 3: return String(localized: "Filtered")
+        case 4: return String(localized: "Manual")
+        default: return String(localized: "Rescheduled")
         }
     }
 }

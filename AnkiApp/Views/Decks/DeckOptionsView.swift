@@ -189,7 +189,7 @@ struct DeckOptionsView: View {
     private func save() {
         guard let col = app.col, var deck = col.deck(deckID) else { return }
         guard let learn = StepFormat.parse(learnSteps), let relearn = StepFormat.parse(relearnSteps) else {
-            app.errorMessage = "Steps must be numbers followed by s, m, h or d, separated by spaces."
+            app.errorMessage = String(localized: "Steps must be numbers followed by s, m, h or d, separated by spaces.")
             return
         }
         var c = conf

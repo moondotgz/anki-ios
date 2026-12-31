@@ -97,7 +97,7 @@ final class AppModel {
     func switchProfile(to id: String) {
         guard id != profile.id, let next = profiles.first(where: { $0.id == id }) else { return }
         guard !isSyncing, !isImporting else {
-            errorMessage = "Wait for the current sync or import to finish before switching profiles."
+            errorMessage = String(localized: "Wait for the current sync or import to finish before switching profiles.")
             return
         }
         col?.close()
@@ -123,7 +123,7 @@ final class AppModel {
         let name = rawName.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !name.isEmpty else { return nil }
         guard !profiles.contains(where: { $0.name.caseInsensitiveCompare(name) == .orderedSame }) else {
-            errorMessage = "A profile named “\(name)” already exists."
+            errorMessage = String(localized: "A profile named “\(name)” already exists.")
             return nil
         }
         let new = Profile(id: UUID().uuidString, name: name)
@@ -136,7 +136,7 @@ final class AppModel {
         let name = rawName.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !name.isEmpty, let idx = profiles.firstIndex(where: { $0.id == id }) else { return }
         guard !profiles.contains(where: { $0.id != id && $0.name.caseInsensitiveCompare(name) == .orderedSame }) else {
-            errorMessage = "A profile named “\(name)” already exists."
+            errorMessage = String(localized: "A profile named “\(name)” already exists.")
             return
         }
         profiles[idx].name = name
@@ -169,7 +169,7 @@ final class AppModel {
             media = try MediaManager(folder: profile.mediaFolder, dbURL: profile.mediaDBURL)
             refresh()
         } catch {
-            errorMessage = "Couldn't open the collection: \(error.localizedDescription)"
+            errorMessage = String(localized: "Couldn't open the collection: \(error.localizedDescription)")
         }
     }
 
@@ -213,7 +213,7 @@ final class AppModel {
     }
 
     func login(username: String, password: String) async -> Bool {
-        busyMessage = "Signing in…"
+        busyMessage = String(localized: "Signing in…")
         defer { busyMessage = nil }
         do {
             let client = SyncClient(endpoint: endpoint)
@@ -237,7 +237,7 @@ final class AppModel {
     func sync() async {
         guard let col, let hostKey, !isSyncing, !isImporting else { return }
         isSyncing = true
-        syncProgress = "Syncing…"
+        syncProgress = String(localized: "Syncing…")
         defer {
             isSyncing = false
             syncProgress = ""
@@ -279,7 +279,7 @@ final class AppModel {
         guard let col, let hostKey else { return }
         fullSyncPrompt = nil
         isSyncing = true
-        busyMessage = upload ? "Uploading to AnkiWeb…" : "Downloading from AnkiWeb…"
+        busyMessage = upload ? String(localized: "Uploading to AnkiWeb…") : String(localized: "Downloading from AnkiWeb…")
         defer {
             isSyncing = false
             busyMessage = nil
@@ -293,7 +293,7 @@ final class AppModel {
                 let newURL = try await CollectionSyncer.fullDownload(client: client, collectionURL: col.url) { _ in }
                 replaceCollection(with: newURL)
             }
-            busyMessage = "Syncing media…"
+            busyMessage = String(localized: "Syncing media…")
             try await syncMediaIfEnabled(client: client, serverUSN: nil)
         } catch {
             errorMessage = error.localizedDescription
@@ -332,7 +332,7 @@ final class AppModel {
             try fm.createDirectory(at: folder, withIntermediateDirectories: true)
             try fm.copyItem(at: url, to: copy)
         } catch {
-            errorMessage = "Couldn't read “\(url.lastPathComponent)”: \(error.localizedDescription)"
+            errorMessage = String(localized: "Couldn't read “\(url.lastPathComponent)”: \(error.localizedDescription)")
             return
         }
         // copies handed over by other apps or the picker live in our Inbox
@@ -384,7 +384,7 @@ final class AppModel {
                 return try importer.importPackage(opened, options: options)
             }.value
         } catch {
-            errorMessage = "Import failed: \(error.localizedDescription)"
+            errorMessage = String(localized: "Import failed: \(error.localizedDescription)")
             return nil
         }
     }
@@ -405,7 +405,7 @@ final class AppModel {
             replaceCollection(with: newURL)
             return true
         } catch {
-            errorMessage = "Restore failed: \(error.localizedDescription)"
+            errorMessage = String(localized: "Restore failed: \(error.localizedDescription)")
             return false
         }
     }
@@ -434,8 +434,8 @@ final class AppModel {
             if !orphans.isEmpty { try col.removeCards(orphans) }
             try col.db.executeBatch("vacuum; analyze")
             infoMessage = result == "ok"
-                ? "Database rebuilt and optimized." + (orphans.isEmpty ? "" : " Removed \(orphans.count) orphaned cards.")
-                : "Database problems found: \(result)"
+                ? String(localized: "Database rebuilt and optimized.") + (orphans.isEmpty ? "" : " " + String(localized: "Removed \(orphans.count) orphaned cards."))
+                : String(localized: "Database problems found: \(result)")
         } catch {
             errorMessage = error.localizedDescription
         }

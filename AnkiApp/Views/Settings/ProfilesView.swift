@@ -85,9 +85,9 @@ struct ProfilesSection: View {
     }
 
     private func account(_ profile: Profile) -> String {
-        if Keychain.get(profile.key("hostKey")) == nil { return "Not signed in" }
+        if Keychain.get(profile.key("hostKey")) == nil { return String(localized: "Not signed in") }
         let name = UserDefaults.standard.string(forKey: profile.key("syncUsername")) ?? ""
-        return name.isEmpty ? "Signed in" : name
+        return name.isEmpty ? String(localized: "Signed in") : name
     }
 }
 

@@ -16,15 +16,15 @@ enum FilteredOrder: Int, CaseIterable, Identifiable {
 
     var title: String {
         switch self {
-        case .oldestSeenFirst: return "Oldest seen first"
-        case .random: return "Random"
-        case .intervalsAscending: return "Increasing intervals"
-        case .intervalsDescending: return "Decreasing intervals"
-        case .mostLapses: return "Most lapses"
-        case .orderAdded: return "Order added"
-        case .orderDue: return "Order due"
-        case .latestAddedFirst: return "Latest added first"
-        case .relativeOverdueness: return "Relative overdueness"
+        case .oldestSeenFirst: return String(localized: "Oldest seen first")
+        case .random: return String(localized: "Random")
+        case .intervalsAscending: return String(localized: "Increasing intervals")
+        case .intervalsDescending: return String(localized: "Decreasing intervals")
+        case .mostLapses: return String(localized: "Most lapses")
+        case .orderAdded: return String(localized: "Order added")
+        case .orderDue: return String(localized: "Order due")
+        case .latestAddedFirst: return String(localized: "Latest added first")
+        case .relativeOverdueness: return String(localized: "Relative overdueness")
         }
     }
 
@@ -64,10 +64,10 @@ enum CustomStudyKind: Hashable {
         var id: String { rawValue }
         var title: String {
             switch self {
-            case .newCards: return "New cards only"
-            case .dueCards: return "Due cards only"
-            case .allReview: return "All review cards in random order"
-            case .allRandom: return "All cards in random order (don't reschedule)"
+            case .newCards: return String(localized: "New cards only")
+            case .dueCards: return String(localized: "Due cards only")
+            case .allReview: return String(localized: "All review cards in random order")
+            case .allRandom: return String(localized: "All cards in random order (don't reschedule)")
             }
         }
     }

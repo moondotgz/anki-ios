@@ -21,9 +21,9 @@ enum AppearanceMode: String, CaseIterable, Identifiable {
 
     var title: String {
         switch self {
-        case .system: return "System"
-        case .light: return "Light"
-        case .dark: return "Dark"
+        case .system: return String(localized: "System")
+        case .light: return String(localized: "Light")
+        case .dark: return String(localized: "Dark")
         }
     }
 
@@ -40,7 +40,21 @@ enum AccentChoice: String, CaseIterable, Identifiable {
     case blue, indigo, purple, pink, red, orange, yellow, green, mint, teal, graphite
     var id: String { rawValue }
 
-    var title: String { rawValue == "graphite" ? "Graphite" : rawValue.capitalized }
+    var title: String {
+        switch self {
+        case .blue: return String(localized: "Blue")
+        case .indigo: return String(localized: "Indigo")
+        case .purple: return String(localized: "Purple")
+        case .pink: return String(localized: "Pink")
+        case .red: return String(localized: "Red")
+        case .orange: return String(localized: "Orange")
+        case .yellow: return String(localized: "Yellow")
+        case .green: return String(localized: "Green")
+        case .mint: return String(localized: "Mint")
+        case .teal: return String(localized: "Teal")
+        case .graphite: return String(localized: "Graphite")
+        }
+    }
 
     var color: Color {
         switch self {
@@ -65,9 +79,9 @@ enum CardNightMode: String, CaseIterable, Identifiable {
 
     var title: String {
         switch self {
-        case .followTheme: return "Follow theme"
-        case .always: return "Always dark"
-        case .never: return "Always light"
+        case .followTheme: return String(localized: "Follow theme")
+        case .always: return String(localized: "Always dark")
+        case .never: return String(localized: "Always light")
         }
     }
 
@@ -86,9 +100,9 @@ enum AnswerButtonStyle: String, CaseIterable, Identifiable {
 
     var title: String {
         switch self {
-        case .tinted: return "Tinted glass"
-        case .clear: return "Clear glass"
-        case .solid: return "Solid colour"
+        case .tinted: return String(localized: "Tinted glass")
+        case .clear: return String(localized: "Clear glass")
+        case .solid: return String(localized: "Solid colour")
         }
     }
 }
@@ -97,7 +111,13 @@ enum AnswerButtonSize: String, CaseIterable, Identifiable {
     case compact, regular, large
     var id: String { rawValue }
 
-    var title: String { rawValue.capitalized }
+    var title: String {
+        switch self {
+        case .compact: return String(localized: "Compact")
+        case .regular: return String(localized: "Regular")
+        case .large: return String(localized: "Large")
+        }
+    }
 
     var height: CGFloat {
         switch self {
@@ -117,11 +137,11 @@ struct AppIconChoice: Identifiable, Hashable {
     var id: String { name ?? "default" }
 
     static let all: [AppIconChoice] = [
-        AppIconChoice(name: nil, title: "Classic", preview: "IconPreview-Classic"),
-        AppIconChoice(name: "AppIcon-Midnight", title: "Midnight", preview: "IconPreview-Midnight"),
-        AppIconChoice(name: "AppIcon-Sunset", title: "Sunset", preview: "IconPreview-Sunset"),
-        AppIconChoice(name: "AppIcon-Forest", title: "Forest", preview: "IconPreview-Forest"),
-        AppIconChoice(name: "AppIcon-Berry", title: "Berry", preview: "IconPreview-Berry"),
-        AppIconChoice(name: "AppIcon-Mono", title: "Mono", preview: "IconPreview-Mono"),
+        AppIconChoice(name: nil, title: String(localized: "Classic"), preview: "IconPreview-Classic"),
+        AppIconChoice(name: "AppIcon-Midnight", title: String(localized: "Midnight"), preview: "IconPreview-Midnight"),
+        AppIconChoice(name: "AppIcon-Sunset", title: String(localized: "Sunset"), preview: "IconPreview-Sunset"),
+        AppIconChoice(name: "AppIcon-Forest", title: String(localized: "Forest"), preview: "IconPreview-Forest"),
+        AppIconChoice(name: "AppIcon-Berry", title: String(localized: "Berry"), preview: "IconPreview-Berry"),
+        AppIconChoice(name: "AppIcon-Mono", title: String(localized: "Mono"), preview: "IconPreview-Mono"),
     ]
 }

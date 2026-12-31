@@ -67,10 +67,10 @@ struct StatsView: View {
 
     private var countsCard: some View {
         let items: [(String, Int, Color)] = [
-            ("New", stats.newCards, .blue),
-            ("Learning", stats.learningCards, .orange),
-            ("Young", stats.youngCards, .green.opacity(0.6)),
-            ("Mature", stats.matureCards, .green),
+            (String(localized: "New"), stats.newCards, .blue),
+            (String(localized: "Learning"), stats.learningCards, .orange),
+            (String(localized: "Young"), stats.youngCards, .green.opacity(0.6)),
+            (String(localized: "Mature"), stats.matureCards, .green),
         ]
         let total = items.reduce(0) { $0 + $1.1 }
         return VStack(alignment: .leading, spacing: 12) {
@@ -137,9 +137,13 @@ struct StatsView: View {
     }
 
     static func duration(_ secs: Int) -> String {
-        if secs < 60 { return "\(secs) seconds" }
+        if secs < 60 { return String(localized: "\(secs) seconds") }
         let minutes = secs / 60
-        if minutes < 60 { return "\(minutes) minute\(minutes == 1 ? "" : "s")" }
-        return String(format: "%.1f hours", Double(secs) / 3600)
+        if minutes < 60 {
+            return minutes == 1
+                ? String(localized: "1 minute")
+                : String(localized: "\(minutes) minutes")
+        }
+        return String(localized: "\(String(format: "%.1f", Double(secs) / 3600)) hours")
     }
 }
